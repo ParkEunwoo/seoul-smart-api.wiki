@@ -26,6 +26,8 @@
 - Collection 내부에 Document들 있음
 - RDMS와 달리 스키마를 따로 갖고 있지 않음 => "동적 스키마"
 - RDMS의 테이블과 비슷한 개념
+- **콜렉션 이름 : 소문자로 시작 & 뒤에 s를 붙인다. (ex. Place(X), place(X), places(O))**
+> 왜냐면 document들의 집합이 collection이므로... / 예를들어, 개발할 때 객체이름(document)을 place라고 하면 collection이름은 자동으로 places라고 정해짐
 
 ## 5. Database 
 - Collection들의 물리적인 컨테이너
