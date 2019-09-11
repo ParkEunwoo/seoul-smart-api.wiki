@@ -16,7 +16,15 @@ git clone https://github.com/ParkEunwoo/seoul-smart-api.git
 입력 시 해당 디렉토리에 `seoul-smart-api` 라는 폴더가 생성된다.  
 해당 폴더 안으로 들어가서 작업을 시작한다.
 
-![](https://i.imgur.com/frfaSg6.png)
+![](https://i.imgur.com/RrU6pw8.png)
+```bash
+git branch -a
+```
+원격 저장소에 있는 브랜치도 확인 가능합니다.
+![](https://i.imgur.com/cRQXvQu.png)
+```bash
+git checkout -t origin/develop
+```
 브랜치 목록을 확인하고 develop 브랜치로 이동한다. 그 후 추가할 기능에 대한 브랜치를 생성한다.
 
 ex) 추가할 기능이 회원가입 일 경우
