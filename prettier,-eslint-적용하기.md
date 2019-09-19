@@ -44,3 +44,5 @@ _(cf.시작하기 전에, **npm**과 **npx**이 설치되어있어야 합니다.
 }
 ```
 9. Prettier 형식 저장 - VSCode의 **User Setting( Ctrl + , )** 에 **`"editor.formatOnSave": true`** 삽입
+
+끝!
